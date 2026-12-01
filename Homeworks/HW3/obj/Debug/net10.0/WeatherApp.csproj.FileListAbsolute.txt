@@ -43,4 +43,3 @@ D:\GitHub_Repos\MIST352_WVU\Homeworks\HW3\obj\Debug\net10.0\refint\WeatherApp.dl
 D:\GitHub_Repos\MIST352_WVU\Homeworks\HW3\obj\Debug\net10.0\WeatherApp.pdb
 D:\GitHub_Repos\MIST352_WVU\Homeworks\HW3\obj\Debug\net10.0\WeatherApp.genruntimeconfig.cache
 D:\GitHub_Repos\MIST352_WVU\Homeworks\HW3\obj\Debug\net10.0\ref\WeatherApp.dll
-D:\GitHub_Repos\MIST352_WVU\Homeworks\HW3\obj\Debug\net10.0\WeatherApp.csproj.Up2Date

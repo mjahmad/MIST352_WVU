@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Methods3")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+883a2c3340767f98d345f5926e1ab9654f3797d6")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+227b88b45dc7cc01c56bbaca51b49e1a097f5625")]
 [assembly: System.Reflection.AssemblyProductAttribute("Methods3")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Methods3")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("More_Conditionals")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+2e08d0625c1b5aec95855ae5ada311d0bd25ab5e")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+227b88b45dc7cc01c56bbaca51b49e1a097f5625")]
 [assembly: System.Reflection.AssemblyProductAttribute("More_Conditionals")]
 [assembly: System.Reflection.AssemblyTitleAttribute("More_Conditionals")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

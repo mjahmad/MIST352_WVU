@@ -1,0 +1,16 @@
+D:\GitHub_Repos\MIST352_WVU\Reviews\FinalExamReview\bin\Debug\net10.0\FinalExamReview.exe
+D:\GitHub_Repos\MIST352_WVU\Reviews\FinalExamReview\bin\Debug\net10.0\FinalExamReview.deps.json
+D:\GitHub_Repos\MIST352_WVU\Reviews\FinalExamReview\bin\Debug\net10.0\FinalExamReview.runtimeconfig.json
+D:\GitHub_Repos\MIST352_WVU\Reviews\FinalExamReview\bin\Debug\net10.0\FinalExamReview.dll
+D:\GitHub_Repos\MIST352_WVU\Reviews\FinalExamReview\bin\Debug\net10.0\FinalExamReview.pdb
+D:\GitHub_Repos\MIST352_WVU\Reviews\FinalExamReview\obj\Debug\net10.0\FinalExamReview.GeneratedMSBuildEditorConfig.editorconfig
+D:\GitHub_Repos\MIST352_WVU\Reviews\FinalExamReview\obj\Debug\net10.0\FinalExamReview.AssemblyInfoInputs.cache
+D:\GitHub_Repos\MIST352_WVU\Reviews\FinalExamReview\obj\Debug\net10.0\FinalExamReview.AssemblyInfo.cs
+D:\GitHub_Repos\MIST352_WVU\Reviews\FinalExamReview\obj\Debug\net10.0\FinalExamReview.csproj.CoreCompileInputs.cache
+D:\GitHub_Repos\MIST352_WVU\Reviews\FinalExamReview\obj\Debug\net10.0\FinalExamReview.sourcelink.json
+D:\GitHub_Repos\MIST352_WVU\Reviews\FinalExamReview\obj\Debug\net10.0\FinalExamReview.dll
+D:\GitHub_Repos\MIST352_WVU\Reviews\FinalExamReview\obj\Debug\net10.0\refint\FinalExamReview.dll
+D:\GitHub_Repos\MIST352_WVU\Reviews\FinalExamReview\obj\Debug\net10.0\FinalExamReview.pdb
+D:\GitHub_Repos\MIST352_WVU\Reviews\FinalExamReview\obj\Debug\net10.0\FinalExamReview.genruntimeconfig.cache
+D:\GitHub_Repos\MIST352_WVU\Reviews\FinalExamReview\obj\Debug\net10.0\ref\FinalExamReview.dll
+D:\GitHub_Repos\MIST352_WVU\Reviews\FinalExamReview\obj\Debug\net10.0\FinalExa.E41C84FC.Up2Date
